@@ -1,0 +1,18 @@
+{
+  "animal_name": "giraffe",
+  "confidence_score": 0.42626953125,
+  "behavior": "The detected giraffe appears in a natural setting and may be engaged in routine wildlife behavior such as movement, observation, or foraging.",
+  "habitat": "forest",
+  "natural_language_description": "The image likely contains a giraffe with confidence 0.43. Alternative animal hypotheses include giraffe (0.43), zebra (0.37), deer (0.19).",
+  "scene_understanding": "Scene context indicates a probable forest environment with confidence 0.48. Secondary habitat candidates are forest (0.48), mountain (0.23).",
+  "estimated_location": "Botswana",
+  "latitude": -12.97225,
+  "longitude": 31.36305,
+  "location_source": "Dataset match",
+  "feature_tensor_shape": [
+    1,
+    2048,
+    1,
+    1
+  ]
+}

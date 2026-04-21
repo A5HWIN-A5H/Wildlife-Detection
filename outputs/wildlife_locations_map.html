@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_4e06db154758ec10eaf0c34ba2f9905d {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_4e06db154758ec10eaf0c34ba2f9905d" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_4e06db154758ec10eaf0c34ba2f9905d = L.map(
+                "map_4e06db154758ec10eaf0c34ba2f9905d",
+                {
+                    center: [11.165754999999997, 60.58748166666667],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 4,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_4e06db154758ec10eaf0c34ba2f9905d);
+
+            
+
+        
+    
+            var tile_layer_958ac61ec18548a61076918623c778c9 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_958ac61ec18548a61076918623c778c9.addTo(map_4e06db154758ec10eaf0c34ba2f9905d);
+        
+    
+            var marker_cluster_db853c2ca878dae91b3584507bafbede = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var marker_d146af6490d179248bdc7371e6638041 = L.marker(
+                [18.81008, 46.83364],
+                {
+}
+            ).addTo(marker_cluster_db853c2ca878dae91b3584507bafbede);
+        
+    
+        var popup_de3c67d0ab2d9fd8d11f0b96f703a080 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8321fd1e24b8b201538c60c83438ac72 = $(`<div id="html_8321fd1e24b8b201538c60c83438ac72" style="width: 100.0%; height: 100.0%;">Animal: tiger<br>Habitat: wetland<br>Confidence: 0.8105<br>Location Source: Dataset match</div>`)[0];
+                popup_de3c67d0ab2d9fd8d11f0b96f703a080.setContent(html_8321fd1e24b8b201538c60c83438ac72);
+            
+        
+
+        marker_d146af6490d179248bdc7371e6638041.bindPopup(popup_de3c67d0ab2d9fd8d11f0b96f703a080)
+        ;
+
+        
+    
+    
+            marker_d146af6490d179248bdc7371e6638041.bindTooltip(
+                `<div>
+                     tiger @ India
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_3433a6df75b62ef99b5bcbf013774552 = L.marker(
+                [24.70965, 84.65505],
+                {
+}
+            ).addTo(marker_cluster_db853c2ca878dae91b3584507bafbede);
+        
+    
+        var popup_4baf7df45fdd13b98dbc05cd45a33521 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d59629bce7b69f8fa390081bb0af33eb = $(`<div id="html_d59629bce7b69f8fa390081bb0af33eb" style="width: 100.0%; height: 100.0%;">Animal: tiger<br>Habitat: wetland<br>Confidence: 0.8105<br>Location Source: Dataset match</div>`)[0];
+                popup_4baf7df45fdd13b98dbc05cd45a33521.setContent(html_d59629bce7b69f8fa390081bb0af33eb);
+            
+        
+
+        marker_3433a6df75b62ef99b5bcbf013774552.bindPopup(popup_4baf7df45fdd13b98dbc05cd45a33521)
+        ;
+
+        
+    
+    
+            marker_3433a6df75b62ef99b5bcbf013774552.bindTooltip(
+                `<div>
+                     tiger @ India
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_0115d8ba6d37c1d05a6cd731bda33698 = L.marker(
+                [24.70965, 84.65505],
+                {
+}
+            ).addTo(marker_cluster_db853c2ca878dae91b3584507bafbede);
+        
+    
+        var popup_0bf6928c8750baa9fa6b5f0c526667c4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_393bbad2ed90e786c970804c7c7d53e9 = $(`<div id="html_393bbad2ed90e786c970804c7c7d53e9" style="width: 100.0%; height: 100.0%;">Animal: tiger<br>Habitat: wetland<br>Confidence: 0.8105<br>Location Source: Dataset match</div>`)[0];
+                popup_0bf6928c8750baa9fa6b5f0c526667c4.setContent(html_393bbad2ed90e786c970804c7c7d53e9);
+            
+        
+
+        marker_0115d8ba6d37c1d05a6cd731bda33698.bindPopup(popup_0bf6928c8750baa9fa6b5f0c526667c4)
+        ;
+
+        
+    
+    
+            marker_0115d8ba6d37c1d05a6cd731bda33698.bindTooltip(
+                `<div>
+                     tiger @ India
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_c0dc46739844a9fd7df9c1e93579b280 = L.marker(
+                [24.70965, 84.65505],
+                {
+}
+            ).addTo(marker_cluster_db853c2ca878dae91b3584507bafbede);
+        
+    
+        var popup_bb83fcddbe8be7a6d67431340072bbe2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_115bbce44ee95825f0161c7258f5104c = $(`<div id="html_115bbce44ee95825f0161c7258f5104c" style="width: 100.0%; height: 100.0%;">Animal: tiger<br>Habitat: wetland<br>Confidence: 0.8105<br>Location Source: Dataset match</div>`)[0];
+                popup_bb83fcddbe8be7a6d67431340072bbe2.setContent(html_115bbce44ee95825f0161c7258f5104c);
+            
+        
+
+        marker_c0dc46739844a9fd7df9c1e93579b280.bindPopup(popup_bb83fcddbe8be7a6d67431340072bbe2)
+        ;
+
+        
+    
+    
+            marker_c0dc46739844a9fd7df9c1e93579b280.bindTooltip(
+                `<div>
+                     tiger @ India
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_99a94a7fb5fabb6edb2f13cac20dd51a = L.marker(
+                [-12.97225, 31.36305],
+                {
+}
+            ).addTo(marker_cluster_db853c2ca878dae91b3584507bafbede);
+        
+    
+        var popup_8f3a313522fe406600526a449176fe5f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_533d2729d982a68647e9c9fda751b5cc = $(`<div id="html_533d2729d982a68647e9c9fda751b5cc" style="width: 100.0%; height: 100.0%;">Animal: giraffe<br>Habitat: forest<br>Confidence: 0.4263<br>Location Source: Dataset match</div>`)[0];
+                popup_8f3a313522fe406600526a449176fe5f.setContent(html_533d2729d982a68647e9c9fda751b5cc);
+            
+        
+
+        marker_99a94a7fb5fabb6edb2f13cac20dd51a.bindPopup(popup_8f3a313522fe406600526a449176fe5f)
+        ;
+
+        
+    
+    
+            marker_99a94a7fb5fabb6edb2f13cac20dd51a.bindTooltip(
+                `<div>
+                     giraffe @ Botswana
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_0e19bbf0bc1923e64a736fc66021bd39 = L.marker(
+                [-12.97225, 31.36305],
+                {
+}
+            ).addTo(marker_cluster_db853c2ca878dae91b3584507bafbede);
+        
+    
+        var popup_c4b9970276f175b5ac1679cc31af64e9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dba6928212bdc2e4c2ebfeed394e5d6c = $(`<div id="html_dba6928212bdc2e4c2ebfeed394e5d6c" style="width: 100.0%; height: 100.0%;">Animal: giraffe<br>Habitat: forest<br>Confidence: 0.4263<br>Location Source: Dataset match</div>`)[0];
+                popup_c4b9970276f175b5ac1679cc31af64e9.setContent(html_dba6928212bdc2e4c2ebfeed394e5d6c);
+            
+        
+
+        marker_0e19bbf0bc1923e64a736fc66021bd39.bindPopup(popup_c4b9970276f175b5ac1679cc31af64e9)
+        ;
+
+        
+    
+    
+            marker_0e19bbf0bc1923e64a736fc66021bd39.bindTooltip(
+                `<div>
+                     giraffe @ Botswana
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            marker_cluster_db853c2ca878dae91b3584507bafbede.addTo(map_4e06db154758ec10eaf0c34ba2f9905d);
+        
+    
+            var heat_map_ea45f12b7e65d706cce0c32b0f841580 = L.heatLayer(
+                [[18.81008, 46.83364, 0.810546875], [24.70965, 84.65505, 0.810546875], [24.70965, 84.65505, 0.810546875], [24.70965, 84.65505, 0.810546875], [-12.97225, 31.36305, 0.42626953125], [-12.97225, 31.36305, 0.42626953125]],
+                {
+  "minOpacity": 0.5,
+  "maxZoom": 18,
+  "radius": 20,
+  "blur": 15,
+}
+            );
+        
+    
+            heat_map_ea45f12b7e65d706cce0c32b0f841580.addTo(map_4e06db154758ec10eaf0c34ba2f9905d);
+        
+    
+            var layer_control_bca681b7838f98d6531f2cc956d1777f_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_958ac61ec18548a61076918623c778c9,
+                },
+                overlays :  {
+                    "Wildlife Predictions" : marker_cluster_db853c2ca878dae91b3584507bafbede,
+                    "Distribution Heatmap" : heat_map_ea45f12b7e65d706cce0c32b0f841580,
+                },
+            };
+            let layer_control_bca681b7838f98d6531f2cc956d1777f = L.control.layers(
+                layer_control_bca681b7838f98d6531f2cc956d1777f_layers.base_layers,
+                layer_control_bca681b7838f98d6531f2cc956d1777f_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_4e06db154758ec10eaf0c34ba2f9905d);
+
+        
+</script>
+</html>

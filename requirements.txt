@@ -1,0 +1,10 @@
+torch
+torchvision
+transformers
+pillow
+pillow-heif
+matplotlib
+openai-clip
+numpy
+pandas
+folium

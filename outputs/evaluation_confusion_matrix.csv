@@ -1,0 +1,11 @@
+ground_truth,tiger,lion,elephant,leopard,deer,bear,wolf,fox,zebra,giraffe
+tiger,1,0,0,0,0,0,0,0,0,0
+lion,0,0,0,0,0,0,0,0,0,0
+elephant,0,0,1,0,0,0,0,0,0,0
+leopard,0,0,0,0,0,0,0,0,0,0
+deer,0,0,0,0,1,0,0,0,0,0
+bear,0,0,0,0,0,0,0,0,0,0
+wolf,0,0,0,0,0,0,0,0,0,0
+fox,0,0,0,0,0,0,0,0,0,0
+zebra,0,0,0,0,0,0,0,0,0,0
+giraffe,0,0,0,0,0,0,0,0,0,0

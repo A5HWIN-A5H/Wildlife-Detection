@@ -1,0 +1,7 @@
+timestamp,animal_name,confidence_score,habitat,estimated_location,latitude,longitude,location_source
+2026-04-16T17:04:32Z,tiger,0.810546875,wetland,India,18.81008,46.83364,Dataset match
+2026-04-16T17:05:33Z,tiger,0.810546875,wetland,India,24.70965,84.65505,Dataset match
+2026-04-16T17:35:03Z,tiger,0.810546875,wetland,India,24.70965,84.65505,Dataset match
+2026-04-16T17:36:40Z,tiger,0.810546875,wetland,India,24.70965,84.65505,Dataset match
+2026-04-16T17:37:28Z,giraffe,0.42626953125,forest,Botswana,-12.97225,31.36305,Dataset match
+2026-04-16T17:40:42Z,giraffe,0.42626953125,forest,Botswana,-12.97225,31.36305,Dataset match

@@ -1,0 +1,4 @@
+filename,ground_truth,predicted,confidence,correct
+IMG_0013.JPG.jpeg,deer,deer,0.2181396484375,1
+IMG_0144.JPG.jpeg,tiger,tiger,0.810546875,1
+IMG_6689.HEIC,elephant,elephant,0.31787109375,1

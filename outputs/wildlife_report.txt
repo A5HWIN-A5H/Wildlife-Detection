@@ -1,0 +1,13 @@
+Wildlife Understanding Report
+================================
+Animal Name: giraffe
+Confidence Score: 0.4263
+Behavior: The detected giraffe appears in a natural setting and may be engaged in routine wildlife behavior such as movement, observation, or foraging.
+Habitat: forest
+Natural Language Description: The image likely contains a giraffe with confidence 0.43. Alternative animal hypotheses include giraffe (0.43), zebra (0.37), deer (0.19).
+Scene Understanding: Scene context indicates a probable forest environment with confidence 0.48. Secondary habitat candidates are forest (0.48), mountain (0.23).
+Estimated Location: Botswana
+Latitude: -12.972250
+Longitude: 31.363050
+Location Source: Dataset match
+Feature Tensor Shape: (1, 2048, 1, 1)
